@@ -16,16 +16,13 @@ MINUTA 15/10
 * **Python** para el desarrollo del script de Web Scraping.
 
 
-* **Base de Datos:**
-* **PostgreSQL**.
+* **Base de Datos:** **PostgreSQL**.
 
 
-* **Frontend:**
-* **React** / **Next.js** o Vite (interfaz de tipo dashboard / tabla de filtrado).
+* **Frontend:** **React** / **Next.js** o Vite (interfaz de tipo dashboard / tabla de filtrado).
 
 
-* **Despliegue (Deploy):**
-* **Render** (conectado directamente con el repositorio de **GitHub** mediante ramas y control de versiones).
+* **Despliegue (Deploy):** **Render** (conectado directamente con el repositorio de **GitHub** mediante ramas y control de versiones).
 
 
 
