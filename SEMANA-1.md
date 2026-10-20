@@ -1,4 +1,4 @@
-MINUTA 2/10
+MINUTA 20/10
 
 ## Minuta de Reunión: Seguimiento del Proyecto
 
